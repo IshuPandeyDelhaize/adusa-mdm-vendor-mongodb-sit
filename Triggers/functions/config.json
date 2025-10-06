@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Atlas_Triggers_delete_from_vmdm_staging_UTILITY_1709069653",
+        "private": false
+    },
+    {
+        "name": "Atlas_Triggers_Read_From_Staging_Flattened_1755282465",
+        "private": true
+    },
+    {
+        "name": "Atlas_Triggers_Delete_From_Staging_Classification_1755282425",
+        "private": true
+    },
+    {
+        "name": "Atlas_Triggers_Read_From_Staging_Entity_1755282442",
+        "private": true
+    },
+    {
+        "name": "Atlas_Triggers_Read_From_Staging_Flattened_1742240810",
+        "private": true
+    },
+    {
+        "name": "Atlas_Triggers_Delete_From_Staging_Flattened_1755282484",
+        "private": true
+    },
+    {
+        "name": "Atlas_Triggers_TEMP_Add_Date_Type_Field_To_versioned_Audit_1712103022",
+        "private": false
+    },
+    {
+        "name": "Atlas_Triggers_setDivisionForLegacyAR_1718714023",
+        "private": false
+    },
+    {
+        "name": "Atlas_Triggers_Delete_From_versioned_Audit_1719600850",
+        "private": false
+    },
+    {
+        "name": "Atlas_Triggers_Copy_Classification_From_Stage_to_Mirror_1755282405",
+        "private": true
+    }
+]

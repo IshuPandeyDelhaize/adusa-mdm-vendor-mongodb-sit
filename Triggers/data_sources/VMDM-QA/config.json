@@ -1,0 +1,10 @@
+{
+    "name": "VMDM-QA",
+    "type": "mongodb-atlas",
+    "config": {
+        "clusterName": "VMDM-QA",
+        "readPreference": "primary",
+        "wireProtocolEnabled": false
+    },
+    "version": 1
+}
